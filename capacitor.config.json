@@ -1,0 +1,8 @@
+{
+  "appId": "com.pizzaflow.beta",
+  "appName": "PizzaFlow Beta",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

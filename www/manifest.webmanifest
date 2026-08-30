@@ -1,0 +1,18 @@
+{
+  "name": "PizzaFlow Beta",
+  "short_name": "PizzaFlow",
+  "description": "Pedidos, cocina y cierre diario para pizzerías.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0C0D0F",
+  "theme_color": "#FF5A3C",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

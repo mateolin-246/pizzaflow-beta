@@ -1,0 +1,21 @@
+{
+  "name": "pizzaflow-beta",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Beta móvil para pedidos, cocina y cierre diario de una pizzería.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "serve": "npx serve www -l 4173",
+    "android:prepare": "npx cap add android && npx cap sync android",
+    "android:build": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "serve": "^14.2.4"
+  }
+}

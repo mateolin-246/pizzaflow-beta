@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">PizzaFlow</title>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff765e"/><stop offset="1" stop-color="#d7371c"/></linearGradient></defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <path d="M121 389 235 91c7-19 34-19 42 0l116 298c8 21-14 40-33 29l-97-56a15 15 0 0 0-15 0l-94 56c-19 11-41-8-33-29Z" fill="#ffd36a" stroke="#fff3cc" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M169 317c53 33 113 33 174 0" fill="none" stroke="#ae2919" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="229" cy="209" r="27" fill="#db3b28"/><circle cx="306" cy="267" r="23" fill="#db3b28"/><circle cx="282" cy="151" r="18" fill="#2a8d4c"/>
+</svg>
